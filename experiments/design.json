@@ -1,0 +1,32 @@
+{
+  "precision_design": {
+    "hit60_pct": {
+      "sd_pp": 12.100016239345477,
+      "halfwidth_pp": 4.5,
+      "normal_n": 28
+    },
+    "coverage_20": {
+      "sd_pp": 0.9464123235801667,
+      "halfwidth_pp": 0.35,
+      "normal_n": 29
+    }
+  },
+  "rounded_total": 30,
+  "fresh_V2_O2": [
+    13,
+    30
+  ],
+  "separate_reporting": true,
+  "graph_control": [
+    "V2 O2 original",
+    "V3 O2 original"
+  ],
+  "supplemental_reference": "V4 O2, 12 groups, distinct branches meeting only at outlet",
+  "fields": 32,
+  "members": 8,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261214,
+  "allocation_seed": 20261215,
+  "MST": "26 neighbours, Euclidean step times mean node cost with average of the two vertical penalties. Kruskal tree pruned to terminals.",
+  "primary": "all attempts, continuous paired contrasts. No improvement gate."
+}

@@ -1,0 +1,13 @@
+name: karst-recovery
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - numpy=2.3.5
+  - scipy=1.17.0
+  - pandas=3.0.0
+  - networkx=3.6.1
+  - numba=0.63.1
+  - scikit-image=0.26.0
+  - matplotlib-base=3.10.8
+  - pillow=12.1.1

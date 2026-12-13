@@ -1,0 +1,12 @@
+name: karst-fit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.2
+  - numpy=2.2.4
+  - scipy=1.15.2
+  - pandas=2.2.3
+  - pip
+  - pip:
+      - gempy==2026.0.3
+      - gempy-engine==2026.0.3.post1

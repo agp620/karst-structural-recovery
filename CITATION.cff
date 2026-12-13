@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the archived software and data version used for the analysis."
+title: "Karst structural recovery under geological uncertainty — synthetic benchmarks and paired evaluation code"
+type: software
+authors:
+  - family-names: "An"
+    given-names: "Guanping"
+    affiliation: "School of Environmental Science and Engineering, Southwest Jiaotong University"
+  - family-names: "Chen"
+    given-names: "Jinna"
+    affiliation: "School of Environmental Science and Engineering, Southwest Jiaotong University"
+  - family-names: "Yang"
+    given-names: "Tingqiao"
+    affiliation: "School of Environmental Science and Engineering, Southwest Jiaotong University"
+  - family-names: "Huang"
+    given-names: "Tao"
+    affiliation: "School of Environmental Science and Engineering, Southwest Jiaotong University"
+version: "1.1.0"
+repository-code: "https://github.com/agp620/karst-structural-recovery"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Four synthetic karst benchmarks for evaluating coverage, crossings and spatially located network topology at matched search counts. The software uses MIT and the research data use CC BY 4.0."
+keywords:
+  - karst
+  - network topology
+  - geological uncertainty
+  - model evaluation
+  - synthetic benchmarks

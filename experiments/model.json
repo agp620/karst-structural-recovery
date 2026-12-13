@@ -1,0 +1,61 @@
+{
+  "obs_seed": [
+    410000,
+    510000
+  ],
+  "geo_seed": [
+    420000,
+    520000
+  ],
+  "path_seed": [
+    430000,
+    530000
+  ],
+  "formal": [
+    "V1",
+    "V2",
+    "V3",
+    "V4"
+  ],
+  "errors_m": [
+    15,
+    12
+  ],
+  "thickness_prior": {
+    "mean": 40,
+    "sd": 16,
+    "range": 150,
+    "regional_sd": 8
+  },
+  "pilot": [],
+  "indicator": {
+    "mean": 40,
+    "sd": 16,
+    "regional_sd": 8,
+    "range": 150,
+    "sigma": 12,
+    "absence": "Phi(-prior_mean/prior_sd_total)",
+    "spatial": "Gaussian bridge with prior range, approximate independent single-site state likelihoods",
+    "positive": "truncated normal marginal transform, update from sampled present sites only",
+    "status_seed_suffix": 401,
+    "priors": [
+      0.5,
+      1,
+      2
+    ],
+    "route_multiplier": 1
+  },
+  "cost": {
+    "lambda_z": 0.008,
+    "floor": 0.03,
+    "noise_amplitude": 0.2,
+    "penalty_by_class": [
+      0,
+      0,
+      0.35,
+      0.85,
+      2.3
+    ],
+    "epsilon": 0.02
+  }
+}

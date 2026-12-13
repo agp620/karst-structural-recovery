@@ -1,0 +1,13 @@
+tmp/
+results/
+source/figures/
+source/*.tex
+!source/T2.tex
+__pycache__/
+*.py[co]
+*.nb[ci]
+data/derived/
+evidence/s5_*
+*.log
+*.aux
+*.out

@@ -1,0 +1,8 @@
+﻿metric,networks,median_abs,max_abs
+c_to_t_p90_m_delta,306,0.12379847,0.85091826
+t_to_c_p90_m_delta,306,0.13503531,1.00178631
+symmetric_p90_m_delta,306,0.16217155,0.69533348
+precision25_pct_delta,306,0.0343914,0.24659619
+precision50_pct_delta,306,0.03810321,0.24691136
+precision60_pct_delta,306,0.03904317,0.23204163
+precision100_pct_delta,306,0.03834602,0.24153093

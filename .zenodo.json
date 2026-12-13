@@ -1,0 +1,34 @@
+{
+  "title": "Karst structural recovery under geological uncertainty — synthetic benchmarks and paired evaluation code",
+  "version": "1.1.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "An, Guanping",
+      "affiliation": "School of Environmental Science and Engineering, Southwest Jiaotong University"
+    },
+    {
+      "name": "Chen, Jinna",
+      "affiliation": "School of Environmental Science and Engineering, Southwest Jiaotong University"
+    },
+    {
+      "name": "Yang, Tingqiao",
+      "affiliation": "School of Environmental Science and Engineering, Southwest Jiaotong University"
+    },
+    {
+      "name": "Huang, Tao",
+      "affiliation": "School of Environmental Science and Engineering, Southwest Jiaotong University"
+    }
+  ],
+  "description": "<p>Four synthetic karst benchmarks for evaluating spatial recovery, geological crossings and located topology under geological uncertainty. Matched search counts and prioritized volumes distinguish search effort from spatial coverage. This release includes paired group designs, fitted surfaces, random seeds, 18,048 generated networks, per-network scores, a least-cost construction and a minimum-spanning-tree control, analysis scripts and figure and table code. The pooled two-window summary combines the original 12 groups with an independently seeded 18-group follow-up. V4 is an exploratory topology test. All inputs are synthetic.</p><p>The code is released under MIT. Research data, experimental configurations and result tables are released under CC BY 4.0. Supported by the National Natural Science Foundation of China, grant 42277043.</p>",
+  "keywords": [
+    "karst",
+    "model evaluation",
+    "synthetic benchmarks",
+    "geological uncertainty",
+    "network topology"
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng"
+}

@@ -1,0 +1,12 @@
+study,generated,g1,g2,both,joint_groups
+V1O1_initial,384,347,345,318,12
+V1O2_initial,384,339,342,310,12
+V2O1_initial,384,350,344,324,12
+V2O2_initial,384,347,344,322,12
+V3O1_initial,384,354,344,328,12
+V3O2_initial,384,339,340,313,12
+V2O2_tree,384,67,114,38,11
+V3O2_tree,384,53,72,21,9
+V2O2_fresh,576,500,501,458,18
+V4O2_fresh,384,345,348,321,12
+V2O2_combined,960,847,845,780,30

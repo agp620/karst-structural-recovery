@@ -1,0 +1,51 @@
+{
+  "version": "v1.0.0",
+  "date": "2026-12-13",
+  "series": [
+    "rules_primary",
+    "paired"
+  ],
+  "expected_counts": [
+    288,
+    4608
+  ],
+  "main_rule": "A1",
+  "cell_m": [
+    25,
+    25,
+    10
+  ],
+  "exclude_endpoint_m": 100,
+  "max_midpoint_step_m": 2.5,
+  "step_check_m": 1.25,
+  "main_volume_pct": 0.2,
+  "volume_pct": [
+    0.1,
+    0.2,
+    0.5,
+    1
+  ],
+  "primary_tolerance_m": 60,
+  "tolerances_m": [
+    25,
+    30,
+    50,
+    60,
+    90,
+    100,
+    120
+  ],
+  "precision": "unique undirected candidate length within true line buffer, per network and per union",
+  "distance": "max of two arc-length weighted directional P90; clip both geometries to exterior of endpoint balls",
+  "branch_match": "minimum total Euclidean distance without replacement; unmatched counts explicit",
+  "v3_cycle": "single cycle biconnected blocks only for geometry; nearest centroid; all cyclic blocks for anchor test",
+  "v3_strict": "single cycle, both deep and shallow anchors, centroid, lowest point, split and rejoin within tolerance; deep arc P90 <= tolerance in same block",
+  "v2_strict": "both inlet paths through north window, common suffix of at least one edge beginning at/above upper surface within tolerance of M",
+  "analysis_scopes": [
+    "all",
+    "joint"
+  ],
+  "resample_unit": "paired observation group for G1,G2; common random field for A1,A2",
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261213
+}

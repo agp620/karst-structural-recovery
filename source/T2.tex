@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\caption{Separate assessment questions, scoring units and evidence requirements.}
+\label{tab:T2}
+\centering\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{.18\linewidth}p{.20\linewidth}X@{}}
+\toprule
+Level & Unit and reference & Quantity and interpretation\\
+\midrule
+1 \enspace Spatial & Set of networks, reference line & Union fraction counts all visited eligible cells. Coverage credits reference length prioritized at each space budget. The normalized integral summarizes four budgets.\\
+& One network, reference line & Precision measures the share of candidate length within 60 m. Symmetric P90 measures deviation in both directions (m). Both are averaged over networks.\\
+\midrule
+2 \enspace Event & Attempt, target point & Minimum eligible crossing distance in 3D. Hits use 30, 60, 90 and 120 m. A missing crossing fails at every finite tolerance.\\
+& Attempt, V2 window and merge & Score full passage by at least one path and by both. Strict recovery requires both and a shared tail beginning above or on the upper surface within 60 m of the reference junction.\\
+\midrule
+3 \enspace Topological & Network, labelled reference graph & Branch recall counts assigned reference branches within 60 m. Score correct cycle rank, labelled graph match and spatially located match separately. V3 adds deep-arc tests.\\
+\midrule
+No mapped reference & Sample or paired samples, no true geometry & Acceptance counts feasible networks. Weighted Jaccard compares occupancy frequencies. Binary Jaccard tests a representative against individual held-out networks.\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize A search returns one network with two inlet paths. Within an observation group, each network casts one vote per visited cell. Statistical contrasts use complete paired observation groups. No score combines the three levels.\end{minipage}
+\end{table}
